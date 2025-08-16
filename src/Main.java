@@ -2,7 +2,7 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-//1st task
+//1st task.
         int i = 123456;
         byte b = -120;
         short s = -32666;
